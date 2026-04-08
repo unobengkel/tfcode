@@ -1,0 +1,5 @@
+{
+  "name": "TinggiKu - Pengukur Tinggi Badan",
+  "description": "Aplikasi antarmuka untuk alat pengukur tinggi badan menggunakan sensor ultrasonik dengan asisten AI.",
+  "requestFramePermissions": []
+}
